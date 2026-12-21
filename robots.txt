@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /app/
+Disallow: /api/
+
+Host: https://ethanjdev.synology.me
+Sitemap: https://ethanjdev.synology.me/sitemap.xml
