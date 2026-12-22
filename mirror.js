@@ -5,7 +5,7 @@
 
   // Keep in sync with components/portfolio/filter-chip-classes.ts (a test checks this).
   var CHIP_ACTIVE = "border-foreground bg-foreground text-background";
-  var CHIP_INACTIVE = "border-border/70 text-muted-foreground hover:bg-accent";
+  var CHIP_INACTIVE = "border-border text-muted-foreground hover:border-foreground/40 hover:text-foreground";
   var FILTER_KEYS = ["company", "group", "status"];
   var EMPTY_TITLE = "조건에 맞는 프로젝트가 없습니다.";
   var EMPTY_DESCRIPTION = "필터를 바꾸거나 '전체'를 선택해 보세요.";
@@ -75,9 +75,9 @@
     empty.id = "mirror-filter-empty";
     empty.hidden = true;
     empty.className =
-      "rounded-[2rem] border border-dashed border-border/70 bg-card/50 px-6 py-12 text-center";
-    var title = document.createElement("h3");
-    title.className = "font-serif text-2xl tracking-tight";
+      "rounded-xl border border-border bg-muted px-6 py-12 text-center";
+    var title = document.createElement("p");
+    title.className = "text-xl font-semibold tracking-tight";
     title.textContent = EMPTY_TITLE;
     var description = document.createElement("p");
     description.className = "mx-auto mt-3 max-w-xl text-sm leading-6 text-muted-foreground";
